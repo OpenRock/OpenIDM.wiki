@@ -355,11 +355,17 @@
     }
 }
 ```
-4. Create new folder `mkdir ui/extension/templates/admin`
+4. Create new folder `mkdir ui/extension/templates/admin` and `mkdir ui/extension/templates/user`
 1. Copy user interface files into `ui/extension/templates/admin/`
 ```
 cp ui/default/enduser/public/templates/admin/AdminUserProfileTemplate.html ui/extension/templates/admin/
 ```
 ```
-cp ui/default/enduser/public/templates/admin/AdminUserRegistrationTemplate.html ui/extension/templates/admin/
+cp ui/default/enduser/public/templates/admin/AdminUserRegistrationTemplate.html ui/extension/templates/admin/    UsersTemplate.html
+```
+```
+cp ui/default/enduser/public/templates/admin/UsersTemplate.html ui/extension/templates/admin/    
+```
+```
+cp ui/default/enduser/public/templates/user/UserProfileTemplate.html ui/extension/templates/user/
 ```
