@@ -355,3 +355,4 @@
     }
 }
 ```
+3. Create new folder `mkdir ui/extension/templates/admin`
