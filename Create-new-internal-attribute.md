@@ -1,3 +1,8 @@
+1. Disable the persisted configuration store `vi conf/config.properties`
+```
+openidm.config.repo.enabled=false
+```
+
 1. Go to directory openidm-project/openidm-zip/target/openidm
 1. Edit conf/repo.orientdb.json
 1. Add new attribute `matricola`
