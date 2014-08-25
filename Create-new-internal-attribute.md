@@ -1,4 +1,4 @@
-1. Disable the persisted configuration store `vi conf/config.properties`
+1. Disable the persisted configuration store `vi conf/config.properties` (optional)
 <br><pre>openidm.config.repo.enabled=false</pre></br>
 1. Go to directory openidm-project/openidm-zip/target/openidm
 1. Edit conf/repo.orientdb.json
