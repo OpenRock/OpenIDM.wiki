@@ -80,7 +80,7 @@ cp ui/default/enduser/public/templates/user/UserProfileTemplate.html ui/extensio
             ...
 }
 </pre></br>
-1. Edit the ui/default/enduser/public/org/forgerock/openidm/ui/admin/users/UsersView.js<br>
+1. Edit the ui/default/enduser/public/org/forgerock/openidm/ui/admin/users/UsersView.js<br> In this way the new attribute is added to users list grid. <br> 
 <pre>
 ...
         {
