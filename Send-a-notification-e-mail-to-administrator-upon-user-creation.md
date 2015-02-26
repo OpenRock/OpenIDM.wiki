@@ -42,6 +42,6 @@ openidm.create('workflow/processinstance', null, params);
 As you can see, there is a variable `object` containing created user.
 
 * **Add your behaviour inside workflow definition**<br>
-We you have to create a new workflow process under **workflow/** folder. You can follow the instructions specified in this page, [Activiti Email Notification](http://openidm.forgerock.org/doc/webhelp/integrators-guide/example-activiti-email-notification-flow.html). In this case you have to copy only workflow definition.
+We you have to create a new workflow process under **workflow/** folder. You can follow the instructions specified in this page, [Activiti Email Notification](http://openidm.forgerock.org/doc/bootstrap/integrators-guide/#example-activiti-email-notification-flow). In this case you have to copy only workflow definition.
 
 
